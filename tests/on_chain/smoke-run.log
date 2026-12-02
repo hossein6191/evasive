@@ -1,0 +1,130 @@
+[11:18:06] RESPONDENT 0x3581dCE852Ed7fb3567C4Fc9081eA0634d1f36a2
+           ANA        0xF982a91bB1B7dD32BC68480f50848Afdb4CB4c7E
+           BO         0x8E107DAa01fC3b8da5E10A5757290cFD24fE7CD8
+           CY         0x24617e23b7C95a4716312F3042393390b60dCaB5
+           STRANGER   0xB796D4311773a743Dd73dC7004f6d22C19b3A20f
+
+[11:18:06] ---- phase A: deploy, deposits, the session, the questions, the replies, three challenges
+      [11:18:50] RESPONDENT deploy evasive.py  0x77945de67d61e46bc89f0678c690dff05f0744b419a2d4f7fcf278638a94433d  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  0x3Ac202053f46FD415EcFB3De6135d508B352d9Af
+PASS  RESPONDENT deploys contracts/evasive.py with quoted fees: FINALIZED, FINISHED_WITH_RETURN  - 3 agree, 0 disagree, 2 idle  0x3Ac202053f46FD415EcFB3De6135d508B352d9Af
+      [11:19:34] RESPONDENT deposit() +0.6 GEN  0xba25fd93a5ff3c709569bd61ea8406fc29f98430d1fbd4353d77fd012c12e3ce  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78630000002823
+PASS  RESPONDENT deposits 0.6 GEN of credit, the stake  - 3 agree, 0 disagree, 2 idle  {"ok": true, "address": "0x3581dce852ed7fb3567c4fc9081ea0634d1f36a2", "added": "600000000000000000",
+      [11:20:20] ANA deposit() +0.05 GEN  0x6cbe8cc6cddd55154d6e7e91803fb89cd1278ec6bd2f69283b2ba108c0d66d4a  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78630000002823
+PASS  ANA deposits 0.05 GEN of credit, one challenge bond  - 3 agree, 0 disagree, 2 idle
+      [11:21:00] BO deposit() +0.05 GEN  0x1fdb5af56489e87b4be47659f670a4be3385303d51ff302d30fbd9a626e3bdea  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78630500002823
+PASS  BO deposits 0.05 GEN of credit, one challenge bond  - 3 agree, 0 disagree, 2 idle
+      [11:21:40] CY deposit() +0.05 GEN  0xad58e2877b460c67529772776d7aeb850f3f8b265050e3ea315c173d81e21f52  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78630250002823
+PASS  CY deposits 0.05 GEN of credit, one challenge bond  - 3 agree, 0 disagree, 2 idle
+      [11:22:20] RESPONDENT open_session(Tidewell app: questions on, 8, 100000000000000000, 600000000000000000, 50000000000000000, 2100, 900, 1800)  0x4b1a26076a56e01885399145e9803038e0597b623f42087e1809dff1605444d4  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78635750002823
+PASS  RESPONDENT opens S1, "Tidewell app: questions on the next release": cap 8, the 0.6 GEN stake from credit, a 0.075 GEN reserve per slot  - 3 agree, 0 disagree, 2 idle  {"ok": true, "session": "S1", "respondent": "0x3581dce852ed7fb3567c4fc9081ea0634d1f36a2", "cap": 8, "fee": "100000000000000000", "stake": "6
+      [11:23:00] RESPONDENT ask(S1, Is this a question the res) +0.1 GEN  0x4e363eef7024adb08919b6efaecc66baf82dd7f7d86f46cd6c6b5b95fc1e598f  FINALIZED FINISHED_WITH_RETURN  5 agree, 0 disagree, 0 idle  fee 126304500004235
+PASS  RESPONDENT tries to ask its own session: refused, the 0.1 GEN back in the same transaction  - 5 agree, 0 disagree, 0 idle  the respondent of S1 may not ask it questions
+      [11:23:39] STRANGER ask(S1, Can I ask a question for h) +0.05 GEN  0x870b59785e067e1a2a494367bbdf5d988461efb284e27828bc0f76d281f822ea  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 126304500002823
+PASS  STRANGER pays half the fee: refused, the 0.05 GEN back  - 3 agree, 0 disagree, 2 idle  the question fee of S1 is 100000000000000000 atto, sent with the call
+      [11:24:20] ANA ask(S1, Will the next release keep) +0.1 GEN  0xdde2b9f73517bee47b9d2dcbb66f27c66a91b358f37ab9710776f6945249d7e8  FINALIZED FINISHED_WITH_RETURN  5 agree, 0 disagree, 0 idle  fee 78637500004235
+PASS  ANA asks question 1, paying 0.1 GEN: "Will the next release keep tide tables for more than one har"  - 5 agree, 0 disagree, 0 idle  {"ok": true, "question": "Q1", "session": "S1", "asker": "0xf982a91bb1b7dd32bc68480f50848afdb4cb4c7e
+      [11:25:05] BO ask(S1, How many paying subscriber) +0.1 GEN  0x45b485a9bfa03368b0c3c4be2a56aa8721bebc19a70c09c574699f360f4b2c0a  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78637250002823
+PASS  BO asks question 2, paying 0.1 GEN: "How many paying subscribers does Tidewell have today?"  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q2", "session": "S1", "asker": "0x8e107daa01fc3b8da5e10a5757290cfd24fe7cd8
+      [11:25:45] CY ask(S1, On what date will the Andr) +0.1 GEN  0x6953b33b8c847091aa6668257d832904dc95f046574cf70525cf37cc9bcda613  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78638000002823
+PASS  CY asks question 3, paying 0.1 GEN: "On what date will the Android version of Tidewell be release"  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q3", "session": "S1", "asker": "0x24617e23b7c95a4716312f3042393390b60dcab5
+      [11:26:26] ANA ask(S1, Does Tidewell send my loca) +0.1 GEN  0xbccabbbeaeeb19f5e496647b9837b27ff0a5e1f9879325d0df50259a4a877692  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 78637000003529
+PASS  ANA asks question 4, paying 0.1 GEN: "Does Tidewell send my location to any company other than you"  - 4 agree, 0 disagree, 1 idle  {"ok": true, "question": "Q4", "session": "S1", "asker": "0xf982a91bb1b7dd32bc68480f50848afdb4cb4c7e
+      [11:27:05] BO ask(S1, Which company hosts the Ti) +0.1 GEN  0x576f736f5ef2780e08acefa4102792cb5ac0df580228f1dd7b7542cb17bd37b8  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78637750002823
+PASS  BO asks question 5, paying 0.1 GEN: "Which company hosts the Tidewell servers?"  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q5", "session": "S1", "asker": "0x8e107daa01fc3b8da5e10a5757290cfd24fe7cd8
+      [11:27:44] CY ask(S1, Can I export my saved harb) +0.1 GEN  0xf6b341ac417a2c29e4a20e94558f4912f25c300436230791086b942d340ec6c6  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78638000002823
+PASS  CY asks question 6, paying 0.1 GEN: "Can I export my saved harbours to a file?"  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q6", "session": "S1", "asker": "0x24617e23b7c95a4716312f3042393390b60dcab5
+      [11:28:25] STRANGER ask(S1, Will the next release keep) +0.1 GEN  0xc333558035598e65388814cef336fb14360314b4c11d2f0310c7c5b291c958b2  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 126304500002823
+PASS  STRANGER asks question 1 again word for word: refused, the session holds it already, the 0.1 GEN back  - 3 agree, 0 disagree, 2 idle  S1 holds this question already, as Q1
+      [11:29:04] STRANGER settle(Q4)  0xc6d7d80879c90e1cedd3187766608c47e870886282da7c8e9366e767549cd95e  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 78628000002823
+PASS  STRANGER tries to settle question 4 before the answer deadline: refused  - 3 agree, 0 disagree, 2 idle  [EXPECTED] the respondent of S1 may reply to Q4 until 1796213502
+      [11:29:43] STRANGER answer(Q1, Yes, of course it does.)  0x09a3a4ec064742d7fa86dc9ddc0af8c46ee18a236e81e7accf7598bedebfeab3  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 78628000002823
+PASS  STRANGER tries to answer question 1: refused, only the respondent replies  - 3 agree, 0 disagree, 2 idle  [EXPECTED] only the respondent of S1 may reply to its questions
+      [11:30:24] RESPONDENT answer(Q1, Yes. The next release keep)  0x7a703d034da4d9329d04efbd5ccb5f005fa98e7524db62c91f78739210677364  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 78630000003529
+PASS  RESPONDENT answers question 1: "Yes. The next release keeps tables for up to five harbours o"  - 4 agree, 0 disagree, 1 idle  {"ok": true, "question": "Q1", "session": "S1", "kind": "answer", "challenge_end": 1796215302}
+      [11:31:03] RESPONDENT answer(Q2, We do not share subscriber)  0x8f6547882b63c50cd767e7ddf35e3183db2a4ab21a24a5b9e7fe183840b3f539  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78629500002823
+PASS  RESPONDENT answers question 2: "We do not share subscriber numbers, so I cannot give you tha"  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q2", "session": "S1", "kind": "answer", "challenge_end": 1796215302}
+      [11:31:43] RESPONDENT answer(Q3, We are very excited about )  0x376219b0a6bd36fcdae15c6c27dfe488f43af768af9da3badedac3590aeacd98  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78630250002823
+PASS  RESPONDENT answers question 3: "We are very excited about Android, and the team is working h"  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q3", "session": "S1", "kind": "answer", "challenge_end": 1796215302}
+      [11:32:23] RESPONDENT answer(Q6, Yes: Settings, then Export)  0x20dc0b63ff2ec43ee8151950fcff0e1cf9a957460125d81f26e5f8168516ffc9  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78629750002823
+PASS  RESPONDENT answers question 6: "Yes: Settings, then Export, writes your saved harbours to a "  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q6", "session": "S1", "kind": "answer", "challenge_end": 1796215302}
+      [11:33:07] RESPONDENT decline(Q5, We do not name our hosting)  0x632d1de4823f3945be86e93b23e7ce41006eefb4ee75afe5d9d65f9714a2f546  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78633250002823
+PASS  RESPONDENT openly declines question 5: settled at once, BO's 0.1 GEN fee back, the reserve back to RESPONDENT  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q5", "session": "S1", "kind": "decline", "outcome": "declined", "to_asker": "100000000000000000", "to_respondent":
+      [11:33:47] BO challenge(Q1, I am not sure the reply sa)  0x15604c7c101aaf9591e498594a4af0b05e47235b30eaffce76fca982058a1369  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 78628000002823
+PASS  BO tries to challenge ANA's question 1: refused, only the asker challenges  - 3 agree, 0 disagree, 2 idle  [EXPECTED] only the asker of Q1 may challenge its reply
+      [11:34:36] ANA challenge(Q1, I am not sure the reply sa)  0xea1bfff13cc8ea55b4eaa16b6220d69cb592bdf6c4cd95e087b3371675b36aeb  FINALIZED FINISHED_WITH_RETURN  3 agree, 1 disagree, 1 idle  fee 78758250002823
+PASS  ANA challenges question 1: mark A, answered (want answered)  - 3 agree, 1 disagree, 1 idle  {"mark":"A","fp":"1e6b037df43f10eb","outcome":"answered","to_asker":"0","to_respondent":"225000000000000000","bond_moved":"50000000000000000"}
+      [11:35:23] BO challenge(Q2, The reply does not give th)  0x987e10134a5d7771f19a1dced9418604d03bb21197450fcb51f60ec8a345f26e  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78758000002823
+PASS  BO challenges question 2: mark D, declined (want declined)  - 3 agree, 0 disagree, 2 idle  {"mark":"D","fp":"60749b2587634241","outcome":"declined","to_asker":"100000000000000000","to_respondent":"75000000000000000","bond_moved":"0"}
+      [11:36:09] CY challenge(Q3, The reply talks about exci)  0xd9cd4bf9d6af17fdcc98bc3fbb0e29cd3f6495671264572af55a2c7af1b2ed9d  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78757500002823
+PASS  CY challenges question 3: mark E, evasive (want evasive)  - 3 agree, 0 disagree, 2 idle  {"mark":"E","fp":"cc2332cb600e37c4","outcome":"evasive","to_asker":"175000000000000000","to_respondent":"0","bond_moved":"0"}
+      [11:36:54] CY challenge(Q3, Still no release date in t)  0xa46f16b19415b63bfdbd477a5aa84a88672160faf7a8bdcd90f243a6840275f2  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 78628000002823
+PASS  CY challenges question 3 again: refused, each reply is challenged once, no second roll  - 3 agree, 0 disagree, 2 idle  [EXPECTED] the reply to Q3 was challenged already; each reply is challenged once
+
+[11:36:54] ---- phase B: the answer deadline passes; a late answer; the unanswered question
+      [11:36:55] waiting 2108 s, by the chain clock, for answer_by of S1 to pass
+      [12:12:45] RESPONDENT answer(Q4, No, we never send your loc)  0x0569f36fc55a667fc3f6141a4e2db301be4189d8ab9fdac8addfe95dd2856951  FINALIZED FINISHED_WITH_ERROR  3 agree, 0 disagree, 2 idle  fee 78628000002823
+PASS  RESPONDENT tries to answer question 4 after the deadline: refused  - 3 agree, 0 disagree, 2 idle  [EXPECTED] the answer deadline of S1 passed at 1796213502
+      [12:13:26] STRANGER settle(Q4)  0x630200791b626027ebab31b68291b609fa138fac797a2ea1059389d4c8add0bf  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78632250002823
+PASS  STRANGER settles question 4: unanswered, ANA gets the 0.1 GEN fee and half the reserve (0.0375 GEN)  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q4", "session": "S1", "outcome": "unanswered", "to_asker": "137500000000000000", "to_respondent": "375000000000000
+
+[12:13:26] ---- phase C: the challenge window ends, settlement, the code read back, the views, the money
+      [12:13:27] waiting 1716 s, by the chain clock, for challenge_end of S1 to pass
+      [12:42:48] STRANGER settle(Q6)  0xc4dddd20cd7d09b45a69ab0d1b31029d3a6128463ff1e4ea4ec38d557bcbfbc8  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 78632250002823
+PASS  STRANGER settles question 6, answered and never challenged: the fee and the reserve to RESPONDENT  - 3 agree, 0 disagree, 2 idle  {"ok": true, "question": "Q6", "session": "S1", "outcome": "answered", "to_asker": "0", "to_respondent": "175000000000000000"}
+      [12:43:30] STRANGER close(S1)  0xc1f9d6805bc5ac2b3cca565bcac5022c4db90b741edb0f912ab44f22b0d2d6b8  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 78629750003529
+PASS  STRANGER closes S1: the unused stake (0.15 GEN, two slots never asked) back to RESPONDENT  - 4 agree, 0 disagree, 1 idle  {"ok": true, "session": "S1", "returned": "150000000000000000", "scorecard": {"asked": 6, "answered": 2, "declined": 2, "evasive": 1, "unanswered": 1, "unclear": 0, "challenged": 3, "open": 0}}
+PASS  the code deployed at 0x3Ac202053f46FD415EcFB3De6135d508B352d9Af is byte for byte contracts/evasive.py  - 50341 bytes, sha256 89d6e94d98f81e39d873c2544fc886f0914cd39ed8817a56d2d732f96ad68d01
+PASS  scorecard(S1) reads asked 6, answered 2, declined 2, evasive 1, unanswered 1, challenged 3, open 0  - {"session":"S1","respondent":"0x3581dce852ed7fb3567c4fc9081ea0634d1f36a2","asked":6,"answered":2,"declined":2,"evasive":1,"unanswered":1,"unclear":0,"challenged":3,"open":0}
+PASS  question(Q3) keeps the question, the reply, CY's reason word for word, the mark and the fingerprint  - {"mark":"E","fp":"cc2332cb600e37c4","outcome":"evasive","to_asker":"175000000000000000"}
+PASS  session(S1) reads closed, nothing open, the stake accounted  - {"to_askers":"512500000000000000","to_respondent":"537500000000000000","bonds_won":"50000000000000000","stake_paid":"112500000000000000"}
+PASS  rules() publishes the question word for word and the comparison
+PASS  before the withdrawals the contract holds exactly the credit it owes, nothing in escrow  - 1350000000000000000 held, stats {"credit_total":"1350000000000000000","escrow_total":"0"}
+      [12:44:32] RESPONDENT withdraw()  0x159f5d6da959370e7283e2e52823324a6ae006b9dc00bee0cfd28eb7135c2a8f  FINALIZED FINISHED_WITH_RETURN  3 agree, 0 disagree, 2 idle  fee 126305500002823
+PASS  RESPONDENT withdraws 0.7375 GEN of credit, and its wallet shows it, less the fee  - 3 agree, 0 disagree, 2 idle  delta 737373694499997177, want 737373694499997177
+      [12:45:16] ANA withdraw()  0x045b5c03304a28da83c9329761f75d43a792469872c98f2f8ca323b2ed87cb43  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 126305500003529
+PASS  ANA withdraws 0.1375 GEN of credit, and its wallet shows it, less the fee  - 4 agree, 0 disagree, 1 idle  delta 137373694499996471, want 137373694499996471
+      [12:46:01] BO withdraw()  0x5ac6746c88a1af6322c24fe98b9b9ebe26c0f4f944aa33a7fc235bfc55a0b626  FINALIZED FINISHED_WITH_RETURN  4 agree, 0 disagree, 1 idle  fee 126305500003529
+PASS  BO withdraws 0.25 GEN of credit, and its wallet shows it, less the fee  - 4 agree, 0 disagree, 1 idle  delta 249873694499996471, want 249873694499996471
+      [12:46:47] CY withdraw()  0xfccc1a3c14b9b73f2339fccdfbd5c678711444716442f232e831ded5e60997cc  FINALIZED FINISHED_WITH_RETURN  5 agree, 0 disagree, 0 idle  fee 126305500004235
+PASS  CY withdraws 0.225 GEN of credit, and its wallet shows it, less the fee  - 5 agree, 0 disagree, 0 idle  delta 224873694499995765, want 224873694499995765
+PASS  the contract ends holding nothing, and stats() agrees: every deposit and fee went out to its owner  - 0 held, {"held":"0","deposited":"750000000000000000","withdrawn":"1350000000000000000","returned":"250000000000000000"}
+PASS  every wallet ends where the money table says: its own bonds, question fees and transaction fees included  - RESPONDENT 0.13653931849996684 (money 0.1375, tx fees 0.000960681500033171)  ANA -0.11294096825001694 (money -0.1125, tx fees 0.000440968250016939)  BO -0.000519597000017644 (money 0, tx fees 0.000519597000017644)  CY -0.02551959725001835 (money -0.025, tx fees 0.00051959725001835)  STRANGER -0.000645759250020467 (money 0, tx fees 0.000645759250020467)
+
+43 passed, 0 failed
+Evasive: 0x3Ac202053f46FD415EcFB3De6135d508B352d9Af  https://explorer-studio.genlayer.com/address/0x3Ac202053f46FD415EcFB3De6135d508B352d9Af
+transactions: 35 in 35 steps; sent a second time: none
+deploy             0x77945de67d61e46bc89f0678c690dff05f0744b419a2d4f7fcf278638a94433d FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+depositRespondent  0xba25fd93a5ff3c709569bd61ea8406fc29f98430d1fbd4353d77fd012c12e3ce FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+deposit_ana        0x6cbe8cc6cddd55154d6e7e91803fb89cd1278ec6bd2f69283b2ba108c0d66d4a FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+deposit_bo         0x1fdb5af56489e87b4be47659f670a4be3385303d51ff302d30fbd9a626e3bdea FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+deposit_cy         0xad58e2877b460c67529772776d7aeb850f3f8b265050e3ea315c173d81e21f52 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+open               0x4b1a26076a56e01885399145e9803038e0597b623f42087e1809dff1605444d4 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+askSelf            0x4e363eef7024adb08919b6efaecc66baf82dd7f7d86f46cd6c6b5b95fc1e598f FINALIZED FINISHED_WITH_RETURN 5 agree, 0 disagree, 0 idle
+askCheap           0x870b59785e067e1a2a494367bbdf5d988461efb284e27828bc0f76d281f822ea FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+ask_1              0xdde2b9f73517bee47b9d2dcbb66f27c66a91b358f37ab9710776f6945249d7e8 FINALIZED FINISHED_WITH_RETURN 5 agree, 0 disagree, 0 idle
+ask_2              0x45b485a9bfa03368b0c3c4be2a56aa8721bebc19a70c09c574699f360f4b2c0a FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+ask_3              0x6953b33b8c847091aa6668257d832904dc95f046574cf70525cf37cc9bcda613 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+ask_4              0xbccabbbeaeeb19f5e496647b9837b27ff0a5e1f9879325d0df50259a4a877692 FINALIZED FINISHED_WITH_RETURN 4 agree, 0 disagree, 1 idle
+ask_5              0x576f736f5ef2780e08acefa4102792cb5ac0df580228f1dd7b7542cb17bd37b8 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+ask_6              0xf6b341ac417a2c29e4a20e94558f4912f25c300436230791086b942d340ec6c6 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+askRepeat          0xc333558035598e65388814cef336fb14360314b4c11d2f0310c7c5b291c958b2 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+settleEarly        0xc6d7d80879c90e1cedd3187766608c47e870886282da7c8e9366e767549cd95e FINALIZED FINISHED_WITH_ERROR 3 agree, 0 disagree, 2 idle
+answerStranger     0x09a3a4ec064742d7fa86dc9ddc0af8c46ee18a236e81e7accf7598bedebfeab3 FINALIZED FINISHED_WITH_ERROR 3 agree, 0 disagree, 2 idle
+answer_1           0x7a703d034da4d9329d04efbd5ccb5f005fa98e7524db62c91f78739210677364 FINALIZED FINISHED_WITH_RETURN 4 agree, 0 disagree, 1 idle
+answer_2           0x8f6547882b63c50cd767e7ddf35e3183db2a4ab21a24a5b9e7fe183840b3f539 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+answer_3           0x376219b0a6bd36fcdae15c6c27dfe488f43af768af9da3badedac3590aeacd98 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+answer_6           0x20dc0b63ff2ec43ee8151950fcff0e1cf9a957460125d81f26e5f8168516ffc9 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+decline_5          0x632d1de4823f3945be86e93b23e7ce41006eefb4ee75afe5d9d65f9714a2f546 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+challengeNotAsker  0x15604c7c101aaf9591e498594a4af0b05e47235b30eaffce76fca982058a1369 FINALIZED FINISHED_WITH_ERROR 3 agree, 0 disagree, 2 idle
+challenge_1        0xea1bfff13cc8ea55b4eaa16b6220d69cb592bdf6c4cd95e087b3371675b36aeb FINALIZED FINISHED_WITH_RETURN 3 agree, 1 disagree, 1 idle
+challenge_2        0x987e10134a5d7771f19a1dced9418604d03bb21197450fcb51f60ec8a345f26e FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+challenge_3        0xd9cd4bf9d6af17fdcc98bc3fbb0e29cd3f6495671264572af55a2c7af1b2ed9d FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+challengeAgain     0xa46f16b19415b63bfdbd477a5aa84a88672160faf7a8bdcd90f243a6840275f2 FINALIZED FINISHED_WITH_ERROR 3 agree, 0 disagree, 2 idle
+answerLate         0x0569f36fc55a667fc3f6141a4e2db301be4189d8ab9fdac8addfe95dd2856951 FINALIZED FINISHED_WITH_ERROR 3 agree, 0 disagree, 2 idle
+settle_4           0x630200791b626027ebab31b68291b609fa138fac797a2ea1059389d4c8add0bf FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+settle_6           0xc4dddd20cd7d09b45a69ab0d1b31029d3a6128463ff1e4ea4ec38d557bcbfbc8 FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+close              0xc1f9d6805bc5ac2b3cca565bcac5022c4db90b741edb0f912ab44f22b0d2d6b8 FINALIZED FINISHED_WITH_RETURN 4 agree, 0 disagree, 1 idle
+withdraw_respondent 0x159f5d6da959370e7283e2e52823324a6ae006b9dc00bee0cfd28eb7135c2a8f FINALIZED FINISHED_WITH_RETURN 3 agree, 0 disagree, 2 idle
+withdraw_ana       0x045b5c03304a28da83c9329761f75d43a792469872c98f2f8ca323b2ed87cb43 FINALIZED FINISHED_WITH_RETURN 4 agree, 0 disagree, 1 idle
+withdraw_bo        0x5ac6746c88a1af6322c24fe98b9b9ebe26c0f4f944aa33a7fc235bfc55a0b626 FINALIZED FINISHED_WITH_RETURN 4 agree, 0 disagree, 1 idle
+withdraw_cy        0xfccc1a3c14b9b73f2339fccdfbd5c678711444716442f232e831ded5e60997cc FINALIZED FINISHED_WITH_RETURN 5 agree, 0 disagree, 0 idle
